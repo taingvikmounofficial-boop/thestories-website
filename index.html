@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STORIES — real people, real journeys, and the moments that shape us.">
+  <meta name="theme-color" content="#f5f2ec">
+  <title>STORIES — Real People. Real Stories.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A collection of human stories, told with honesty. <span>EST. 2026</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Stories home">STORIES<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#latest">Discover</a><a href="#categories">Categories</a><a href="#about">Our Journal</a>
+      <a class="nav-submit" href="#submit">Share a story <span>↗</span></a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE HUMAN EXPERIENCE · ISSUE NO. 01</p>
+        <h1>Every life has<br> a story <em>worth telling.</em></h1>
+        <p class="hero-intro">Stories that move us, challenge us, and remind us what it means to be human. Discover the extraordinary in everyday lives.</p>
+        <a class="text-link" href="#latest">Explore the stories <span>↘</span></a>
+        <div class="hero-note"><span class="note-mark">“</span><span>Behind every face is a world<br>we have yet to discover.</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Sunrise over a quiet landscape">
+        <div class="image-caption"><span>01 / 04</span><span>THE BEAUTY OF BEGINNINGS</span></div>
+        <div class="vertical-label">PEOPLE · PURPOSE · POSSIBILITY</div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <p>NOT JUST STORIES.<br><strong>STORIES THAT STAY.</strong></p>
+      <p class="strip-description">From quiet acts of courage to life-changing journeys, we share voices and perspectives that deserve to be heard.</p>
+      <span class="strip-symbol">✳</span>
+    </section>
+
+    <section class="section" id="latest">
+      <div class="section-heading">
+        <div><p class="eyebrow">READ · REFLECT · CONNECT</p><h2>Latest <em>stories</em></h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search stories..." aria-label="Search stories"></label>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All stories <span>06</span></button>
+        <button class="filter" data-category="Life & Struggle">Life &amp; Struggle</button>
+        <button class="filter" data-category="Inspiration">Inspiration</button>
+        <button class="filter" data-category="People">People</button>
+        <button class="filter" data-category="Success">Success</button>
+      </div>
+      <div class="story-grid" id="storyGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No stories found. Try another search.</p>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-star">✳</span>
+      <blockquote>“You never know how strong you are<br>until being strong is your only choice.”</blockquote>
+      <p>A REMINDER TO KEEP GOING</p>
+    </section>
+
+    <section class="section category-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT READ</p><h2>Explore by <em>feeling</em></h2></div></div>
+      <div class="category-grid">
+        <a href="#latest" class="category-card" data-jump="Life & Struggle"><span>01</span><strong>Life &amp;<br>Struggle</strong><i>↗</i></a>
+        <a href="#latest" class="category-card" data-jump="Inspiration"><span>02</span><strong>Hope &amp;<br>Inspiration</strong><i>↗</i></a>
+        <a href="#latest" class="category-card" data-jump="People"><span>03</span><strong>People &amp;<br>Culture</strong><i>↗</i></a>
+        <a href="#latest" class="category-card" data-jump="Success"><span>04</span><strong>Paths to<br>Success</strong><i>↗</i></a>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=85" alt="Portrait of a woman looking thoughtfully into the distance"></div>
+      <div class="about-copy"><p class="eyebrow">WHY WE TELL STORIES</p><h2>A little more<br><em>understanding.</em></h2><p>We believe stories bring us closer. They help us see the world through someone else's eyes, find courage in unexpected places, and remember that no one is alone in their journey.</p><a href="#submit" class="text-link">Be part of the journal <span>↗</span></a></div>
+    </section>
+
+    <section class="submit-section" id="submit">
+      <p class="eyebrow">YOUR VOICE MATTERS</p>
+      <h2>Have a story<br>to <em>share?</em></h2>
+      <p>Every meaningful story starts with someone willing to tell it. We would love to hear yours.</p>
+      <a class="submit-button" href="mailto:hello@yourstories.example?subject=My%20Story%20Submission">Submit your story <span>↗</span></a>
+      <small>Replace this email address with your own before publishing.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#">STORIES<span>.</span></a>
+    <p>Real people. Real stories. Real inspiration.</p>
+    <div class="footer-bottom"><span>© 2026 STORIES JOURNAL</span><span>MADE TO BE READ · SHARED · REMEMBERED</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <dialog class="story-dialog" id="storyDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close story">×</button>
+    <img id="dialogImage" src="" alt="">
+    <div class="dialog-content"><p class="eyebrow" id="dialogMeta"></p><h2 id="dialogTitle"></h2><p id="dialogBody"></p><p class="dialog-signoff">STORIES JOURNAL <span>✳</span></p></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
